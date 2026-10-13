@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookFinder | Tu próxima lectura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<header class="hero">
+    <nav class="navbar">
+        <a href="#" class="logo">BookFinder<span>.</span></a>
+        <span class="nav-label">TU RINCÓN LITERARIO</span>
+    </nav>
+
+    <div class="hero-content">
+        <div class="hero-text">
+            <span class="eyebrow">✦ UN MUNDO DE HISTORIAS</span>
+
+            <h1>Tu próxima historia <span>empieza aquí.</span></h1>
+
+            <p>
+                Desde aventuras inolvidables hasta historias que
+                te llegan al corazón. Encuentra ese libro que
+                todavía no sabías que necesitabas.
+            </p>
+
+            <a href="#search-form" class="hero-link">
+                Encuentra tu próximo libro <span>↓</span>
+            </a>
+        </div>
+
+        <div class="hero-books" aria-label="Ilustración decorativa de libros">
+            <div class="book-decoration book-one">
+                <span>PEQUEÑAS</span>
+                <strong>historias<br>infinitas</strong>
+                <small>UNA NUEVA AVENTURA</small>
+            </div>
+
+            <div class="book-decoration book-two">
+                <span>THE ART OF</span>
+                <strong>slow<br>living</strong>
+                <small>TAKE YOUR TIME</small>
+            </div>
+
+            <div class="book-decoration book-three">
+                <span>VOL. 01</span>
+                <strong>Entre<br>páginas</strong>
+                <small>BOOKFINDER EDITION</small>
+            </div>
+
+            <span class="decoration-star star-one">✳</span>
+            <span class="decoration-star star-two">✦</span>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <span>PARA SOÑAR, DESCUBRIR Y SENTIR</span>
+        <span>UNA PÁGINA A LA VEZ ↓</span>
+    </div>
+</header>
+
+    <main>
+       
+
+    <div class="section-heading">
+        <span class="eyebrow">TU PRÓXIMA LECTURA</span>
+        <h2>Hay un libro para cada momento.</h2>
+        <p>Busca por título o autor y déjate sorprender.</p>
+    </div>
+
+    <form id="search-form" class="search-box">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="¿Qué te gustaría leer hoy?"
+            aria-label="Buscar libros por título o autor"
+            required
+        >
+
+        <button type="submit">Explorar libros <span>→</span></button>
+    </form>
+
+    <p id="message">Tu próxima historia está a solo una búsqueda.</p>
+
+    <section id="results"></section>
+    
+<dialog id="book-dialog" class="book-dialog">
+    <button
+        type="button"
+        id="close-dialog"
+        class="close-dialog"
+        aria-label="Cerrar detalles"
+    >×</button>
+
+    <div id="book-details" class="book-details"></div>
+</dialog>
+    
+<section class="favorites-section">
+    <div class="section-heading">
+        <span class="eyebrow">TU PEQUEÑA COLECCIÓN</span>
+        <h2>Libros que te han enamorado. <span>♥</span></h2>
+        <p>Guarda aquí las historias que quieres leer algún día.</p>
+    </div>
+
+    <div id="favorites-list" class="favorites-grid"></div>
+
+    <p id="favorites-message">
+        Todavía no tienes favoritos. ¡Explora libros y guarda los que te gusten!
+    </p>
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

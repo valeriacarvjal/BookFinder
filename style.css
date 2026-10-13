@@ -860,3 +860,83 @@ button:focus-visible {
         font-size: 25px;
     }
 }
+/* =========================
+   15. MÁRGENES UNIFICADOS
+========================= */
+
+:root {
+    --content-width: 1150px;
+    --page-gutter: 28px;
+}
+
+/* Portada: misma línea de contenido */
+.hero {
+    padding-left: var(--page-gutter);
+    padding-right: var(--page-gutter);
+}
+
+.navbar,
+.hero-bottom {
+    width: 100%;
+    max-width: var(--content-width);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-content {
+    max-width: var(--content-width);
+}
+
+/* Contenido principal */
+main {
+    width: calc(100% - var(--page-gutter) * 2);
+    max-width: var(--content-width);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Descubrimiento y favoritos */
+.discovery {
+    width: 100%;
+    max-width: var(--content-width);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.favorites-section {
+    width: 100%;
+}
+
+/* Buscador alineado con el contenido */
+.search-box {
+    width: 100%;
+    max-width: 760px;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* Resultados y favoritos ocupan el ancho disponible */
+#results,
+.favorites-grid {
+    width: 100%;
+}
+
+/* Móviles */
+@media (max-width: 760px) {
+    :root {
+        --page-gutter: 22px;
+    }
+
+    .hero {
+        padding-left: var(--page-gutter);
+        padding-right: var(--page-gutter);
+    }
+}
+
+@media (max-width: 480px) {
+    :root {
+        --page-gutter: 16px;
+    }
+}
